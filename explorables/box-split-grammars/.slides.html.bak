@@ -3,13 +3,58 @@
   Explorable presentation deck.
 -->
 
+<section class="slide s-sloth-cover" id="sloth-lab" data-part="Sloth Lab">
+  <div class="cover-badge">Sloth Lab</div>
+  <h2>Procedural Content Generation in Minecraft</h2>
+  <p class="lede">Automated Settlement Generation and Box-Split Grammars</p>
+  <div class="cover-footer">
+    <span class="lead-pill">Led by <strong>Dr. Markus Eger</strong></span>
+  </div>
+  <aside class="notes">Hi! I'm here to represent Sloth Lab led by Dr. Markus Eger. Our lab focuses on Procedural Content Generation in Minecraft. Currently we are working on a Automated Settlement Generator and Box-Split Grammars.</aside>
+</section>
+
+<section class="slide s-presenter" id="presenter" data-part="Sloth Lab">
+  <div class="presenter-info">
+    <p class="kicker">Presenter</p>
+    <h2>Michael Dudzinski</h2>
+    <ul class="presenter-roles" aria-label="Presenter details">
+      <li class="role-pill role-blue"><span class="num">3</span>rd Year Robotics Engineering Student</li>
+      <li class="role-pill role-sun">Group Tutor · Sloth Lab</li>
+    </ul>
+  </div>
+  <figure class="presenter-photo">
+    <img src="img/michael-dudzinski.jpg" width="768" height="1024" alt="Michael Dudzinski sitting on a rock surrounded by pine trees">
+  </figure>
+  <aside class="notes">oop and here's me, My name is Michael and I am a 3rd Year Robotics Engineering Student and the Group Tutor for Sloth Lab.</aside>
+</section>
+
+<section class="slide s-gdmc" id="gdmc" data-part="GDMC Competition">
+  <p class="kicker">Competition</p>
+  <h2>The Generative Design in Minecraft (GDMC) Competition</h2>
+
+  <div class="gdmc-main">
+    <ul class="points gdmc-points">
+      <li><strong>Goal:</strong> <q>Write an algorithm to create settlements on any given Minecraft map.</q></li>
+      <li><strong>Focus:</strong> Terrain analysis, zoning, building generation, variation, usability, and plausibility.</li>
+      <li><strong>Approach:</strong> We use a grammar-based method introduced in Dr. Eger’s paper.</li>
+    </ul>
+
+    <figure class="poss-figure gdmc-single-fig">
+      <img src="img/terrain-analysis.png" width="1130" height="1130" alt="Terrain analysis map showing Minecraft biomes, water bodies, anchor radius circles, and connecting graph edges">
+      <figcaption>Terrain Analysis</figcaption>
+    </figure>
+  </div>
+
+  <aside class="notes">So what does our lab do? Well we compete in the Generative Design in Minecraft Competition known as GDMC, which is held annually. The goal of this competition is to Write an algorithm to create settlements on any given Minecraft map. Our settlement generator focuses on Terrain analysis, building generation, usability, and plausibility. For our approach to creating buildings we are using a grammar-based method introduced in Dr. Eger's paper.</aside>
+</section>
+
 <section class="slide s-paper-intro" id="paper" data-part="Research Paper">
   <p class="kicker">Research Paper</p>
   <h2>Instant Architecture in Minecraft using Box-Split Grammars</h2>
   <p class="sub">Presented by Markus Eger at Foundations of Digital Games (FDG <span class="num">'22</span>)</p>
   <ul class="points">
     <li>Past building tools forced creators to make specialized coding languages to generate structures.</li>
-    <li>Instead, this paper uses Box-Split Grammars written in Python to work with most game engines, letting you generate a building simply by slicing boxes.</li>
+    <li>Instead, this paper uses Box-Split Grammars written in Python that works with most game engines, letting you generate a building simply by slicing boxes.</li>
   </ul>
   <aside class="notes">Introduce the research paper: Instant Architecture in Minecraft using Box-Split Grammars by Markus Eger</aside>
 </section>
@@ -173,7 +218,7 @@
   </header>
   <div class="play-room" data-max="1.15">
     <div class="play-set">
-      <iframe data-src="demo/rules.html?mode=constraints&amp;v=7" width="1290" height="380" scrolling="no" title="Interactive Castle Wall Rules and Constraints Demo"></iframe>
+      <iframe data-src="demo/rules.html?mode=constraints&amp;v=8" width="1290" height="380" scrolling="no" title="Interactive Castle Wall Rules and Constraints Demo"></iframe>
     </div>
   </div>
   <aside class="notes">Explain rules and constraints</aside>
@@ -270,13 +315,11 @@
   <aside class="notes">Explain what Box-Split Grammars allow us to do</aside>
 </section>
 
-<section class="slide s-big-list s-discuss" id="discuss" data-part="Discussion">
-  <p class="kicker">Reflection</p>
-  <h2>Discuss with your table</h2>
-  <ol class="share">
-    <li>What makes Python better than a specialized coding language for writing grammar rules?</li>
-    <li>How could box splitting be applied to handle connected structures like roads and bridges?</li>
-    <li>Where else in procedural generation could Box-Split Grammars be applied?</li>
-  </ol>
-  <aside class="notes">Open discussion questions encouraging participants to analyze the trade-offs of Python-embedded grammars and general procedural content generation challenges.</aside>
+<section class="slide s-join" id="join" data-part="Join Us">
+  <div class="cover-badge">Sloth Lab</div>
+  <h2>Interested in Joining?</h2>
+  <p class="lede">Please reach out by email:</p>
+  <a class="join-email" href="mailto:mdudzins@ucsc.edu">mdudzins@ucsc.edu</a>
+  <p class="caveat join-note"><b>Note:</b> Lab space is limited.</p>
+  <aside class="notes">Thank everyone for listening and invite anyone interested in joining Sloth Lab to email mdudzins@ucsc.edu, noting that space in the lab is limited.</aside>
 </section>

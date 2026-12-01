@@ -59,12 +59,214 @@
 }
 
 /* Consistent top alignment and header baseline across Slides 1-4 */
+.slide.s-gdmc,
 .slide.s-paper-intro,
 .slide.s-intro-hook,
 .slide.s-takeaway,
 .slide.s-possibilities {
   padding: 44px 72px 42px;
   justify-content: flex-start;
+}
+
+/* Opening Slide 1: Sloth Lab Title Cover */
+.slide.s-sloth-cover {
+  padding: 72px 110px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(circle at 50% 0%, #f0f5ff 0%, #ffffff 68%);
+}
+
+.cover-badge {
+  display: inline-block;
+  padding: 10px 28px;
+  border-radius: 999px;
+  background: var(--blue-tint);
+  color: var(--blue-tone);
+  font-family: var(--f-head);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+
+.slide.s-sloth-cover h2 {
+  font-family: var(--f-head);
+  font-size: 76px;
+  font-weight: 700;
+  line-height: 1.12;
+  color: var(--ink);
+  max-width: 1240px;
+}
+
+.slide.s-sloth-cover .lede {
+  font-size: 40px;
+  line-height: 1.3;
+  color: var(--ink-2);
+  margin-top: 26px;
+  max-width: 1120px;
+}
+
+.cover-footer {
+  margin-top: 52px;
+}
+
+.lead-pill {
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: 14px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  font-family: var(--f-head);
+  font-size: 30px;
+  color: var(--ink-2);
+}
+
+.lead-pill strong {
+  color: var(--blue-tone);
+  font-weight: 700;
+}
+
+/* Opening Slide 2: Presenter & Image Placeholder */
+.slide.s-presenter {
+  padding: 64px 80px;
+}
+
+.slide.active.s-presenter {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.presenter-info .kicker {
+  font-family: var(--f-head);
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--blue-tone);
+  margin-bottom: 10px;
+}
+
+.presenter-info h2 {
+  font-size: 62px;
+  font-weight: 700;
+  line-height: 1.12;
+  color: var(--ink);
+}
+
+.presenter-roles {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.role-pill {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-family: var(--f-head);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.role-blue {
+  background: var(--blue-tint);
+  color: var(--blue-tone);
+}
+
+.role-sun {
+  background: var(--sun-tint);
+  color: var(--sun-tone);
+}
+
+.presenter-photo {
+  margin: 0;
+  height: 640px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.presenter-photo img {
+  max-height: 100%;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  border-radius: 20px;
+  object-fit: contain;
+  box-shadow: var(--shadow);
+}
+
+/* Opening Slide 3: GDMC Competition (aligned with Slide 4 bullets & Slide 20 gallery + band) */
+.slide.s-gdmc {
+  padding: 44px 72px 42px;
+}
+
+.slide.s-gdmc .kicker {
+  font-family: var(--f-head);
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--blue-tone);
+  margin-bottom: 8px;
+}
+
+.slide.s-gdmc h2 {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--ink);
+  max-width: 1456px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.gdmc-main {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 630px;
+  gap: 48px;
+  align-items: start;
+}
+
+.slide.s-gdmc .gdmc-points {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.46;
+  color: var(--ink-2);
+}
+
+.slide.s-gdmc .gdmc-points li {
+  margin-bottom: 34px;
+}
+
+.slide.s-gdmc .gdmc-points li:last-child {
+  margin-bottom: 0;
+}
+
+.slide.s-gdmc .gdmc-points strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.slide.s-gdmc .gdmc-points q {
+  font-style: italic;
+  quotes: "“" "”";
+}
+
+.slide.s-gdmc .gdmc-single-fig img {
+  max-height: 585px;
 }
 
 .slide.chapter {
@@ -360,28 +562,53 @@
   display: block;
 }
 
-/* Slide 7: Discussion */
-.slide.s-discuss .kicker {
-  font-family: var(--f-head);
-  font-size: 26px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--accent);
-  margin-bottom: 12px;
+/* Final Slide: Join Sloth Lab */
+.slide.s-join {
+  padding: 72px 110px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(circle at 50% 100%, #f0f5ff 0%, #ffffff 68%);
 }
 
-.slide.s-discuss h2 {
-  font-size: 64px;
-  font-weight: 800;
+.slide.s-join h2 {
+  font-family: var(--f-head);
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1.12;
   color: var(--ink);
 }
 
-.slide.s-discuss .share {
-  margin-top: 36px;
+.slide.s-join .lede {
+  font-size: 34px;
+  line-height: 1.38;
+  color: var(--ink-2);
+  margin-top: 22px;
+  max-width: 960px;
 }
 
-.slide.s-discuss .share li {
-  font-size: 34px;
-  line-height: 1.42;
+.join-email {
+  display: inline-block;
+  margin-top: 38px;
+  padding: 18px 42px;
+  border-radius: 16px;
+  background: var(--blue-tint);
+  border: 2px solid var(--accent);
+  font-family: var(--f-mono);
+  font-size: 38px;
+  font-weight: 600;
+  color: var(--blue-tone);
+  text-decoration: none;
+  box-shadow: var(--shadow);
+}
+
+.join-email:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.slide.s-join .join-note {
+  margin-top: 42px;
+  font-size: 28px;
+  padding: 16px 30px;
 }
